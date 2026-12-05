@@ -1,1 +1,2 @@
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=200&size=11&pause=1000&color=35F716&vCenter=true&random=true&width=435&lines=Student+at+Bach+Khoa+Sai+Gon+College.;Passionate+about+programming+since+7th+grade.;Quick+fox+jumps+nightly+above+wizard.;Crafting+smooth%2C+accessible%2C+and+modern+web+experiences.;Frontend+Developer+%26+Creative+Coder.)](https://git.io/typing-svg)
